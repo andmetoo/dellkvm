@@ -9,7 +9,7 @@ require (
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/nicksnyder/go-i18n/v2 v2.6.1
 	github.com/pelletier/go-toml/v2 v2.4.2
-	golang.org/x/text v0.32.0
+	golang.org/x/text v0.39.0
 )
 
 require (
